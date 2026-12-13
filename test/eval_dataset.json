@@ -1,0 +1,83 @@
+
+[
+  {
+    "id": 1,
+    "question": "DocLayNetは何を目的としたデータセットですか？",
+    "expected_answer": "文書のレイアウト分析を行うためのデータセットです。",
+    "evidence": "DocLayNet: A Large Human-Annotated Dataset for Document-Layout Analysis",
+    "page": 1,
+    "category": "basic"
+  },
+  {
+    "id": 2,
+    "question": "DocLayNetには何ページ分のPDFデータが含まれていますか？",
+    "expected_answer": "80,863ページです。",
+    "evidence": "DocLayNet contains 80863 PDF pages.",
+    "page": 3,
+    "category": "basic"
+  },
+  {
+    "id": 3,
+    "question": "DocLayNetのレイアウト情報には、何種類のラベルが定義されていますか？",
+    "expected_answer": "11種類です。",
+    "evidence": "We define 11 distinct labels for layout features.",
+    "page": 3,
+    "category": "basic"
+  },
+  {
+    "id": 4,
+    "question": "DocLayNetのページは、どの6種類の文書カテゴリーに分類されていますか？",
+    "expected_answer": "Financial Reports、Manuals、Scientific Articles、Laws & Regulations、Patents、Government Tendersです。",
+    "evidence": "The pages in DocLayNet can be grouped into six distinct categories, namely Financial Reports, Manuals, Scientific Articles, Laws & Regulations, Patents and Government Tenders.",
+    "page": 3,
+    "category": "basic"
+  },
+  {
+    "id": 5,
+    "question": "DocLayNetで2人のアノテーションが付けられたページと、3人のアノテーションが付けられたページは、それぞれ何ページですか？",
+    "expected_answer": "2人のアノテーションが付けられたページは7,059ページ、3人のアノテーションが付けられたページは1,591ページです。",
+    "evidence": "7059 carry two instances of human annotations, and 1591 carry three.",
+    "page": 3,
+    "category": "numeric"
+  },
+  {
+    "id": 6,
+    "question": "DocLayNetのTable 1にあるTableクラスのCountとinter-annotator agreementはいくつですか？",
+    "expected_answer": "34,733件で、一致度は77〜81％です。",
+    "evidence": "Table 1: DocLayNet dataset overview. Table row: Table 34733 ... All 77-81.",
+    "page": 4,
+    "category": "numeric"
+  },
+  {
+    "id": 7,
+    "question": "DocLayNetがPubLayNetやDocBankと異なり、人手によるアノテーションを採用した理由と、それによって得られる利点は何ですか？",
+    "expected_answer": "人手によるアノテーションは、プログラムによる元データがなくても多様なPDF文書を扱え、実際のページ構造をより自然に解釈できるためです。",
+    "evidence": "The freedom to annotate any type of document without requiring a programmatic source. ... The human-interpreted layout can significantly deviate from the programmatic layout used in typesetting.",
+    "page": 3,
+    "category": "multi_hop"
+  },
+  {
+    "id": 8,
+    "question": "DocLayNetでは、データセットを訓練・テスト・検証用に分割する際、なぜ文書単位で分割していますか？また、ページ単位で分割するとどのような問題が起こりますか？",
+    "expected_answer": "同じ文書のページが複数のデータセットに分散することを防ぐためです。ページ単位で分割すると、同じ文書のレイアウトが訓練データとテストデータの両方に含まれ、モデルの精度が実際より高く評価される可能性があります。",
+    "evidence": "We prevent leakage of unique layouts across sets, which has a large effect on model accuracy scores. ... Naive page-wise split will result in ~10% point improvement.",
+    "page": 2,
+    "category": "multi_hop"
+  },
+  {
+    "id": 9,
+    "question": "DocLayNetのPDFページを解析する際に、使用したLLMのモデル名は何ですか？",
+    "expected_answer": "本文に記載なし。",
+    "evidence": "論文中にPDFページの解析に使用したLLMのモデル名は記載されていません。",
+    "page": null,
+    "category": "unanswerable"
+  },
+  {
+    "id": 10,
+    "question": "DocLayNetのデータセット作成に使用したGPUの製品名は何ですか？",
+    "expected_answer": "本文に記載なし。",
+    "evidence": "論文中にデータセット作成に使用したGPUの製品名は記載されていません。",
+    "page": null,
+    "category": "unanswerable"
+  }
+]
